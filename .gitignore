@@ -1,0 +1,12 @@
+.env
+.mcp.json
+.tmp/
+credentials.json
+token.json
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Upstream n8n starter kit (own git repo + secrets)
+self-hosted-ai-starter-kit/
